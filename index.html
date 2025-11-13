@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LABYU</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .container {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .intro {
+      padding: 40px 20px 80px;
+      line-height: 1.8;
+      font-size: 1.1rem;
+      max-width: 800px;
+      margin: auto;
+      text-align: justify;
+      color: #4b2c2c;
+      animation: fadeIn 2s ease;
+    }
+
+    .intro strong {
+      color: #d6336c;
+    }
+
+    .fadeInPink {
+      color: #d6336c;
+      animation: fadeIn 2s ease-in;
+      font-weight: bold;
+    }
+
+    .heart-divider {
+      font-size: 2rem;
+      text-align: center;
+      margin: 30px 0;
+      color: #ff4d94;
+      animation: heartbeat 1.5s infinite;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+    .start-btn {
+      display: inline-block;
+      background: #d6336c;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background 0.3s ease, transform 0.3s ease;
+    }
+
+    .start-btn:hover {
+      background: #ff4d94;
+      transform: scale(1.05);
+    }
+
+    body {
+      opacity: 0;
+      animation: fadeInBody 1.5s forwards ease-in;
+    }
+
+    @keyframes fadeInBody {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="memories.html">Memories</a>
+      <a href="letter.html">Letter</a>
+      <a href="mood.html">Special</a>
+    </nav>
+
+    <header>
+      <h1>Hi My Love </h1>
+      <p>Welcome to something I made just for you hehe</p>
+    </header>
+
+    <section class="intro">
+      <p>
+        I know this isn’t a grand gift, but I made this with <strong>love, time, and sincerity</strong>.  
+        This is all I can afford for now,  
+        but I made it with love and with you in mind.  
+        Every detail here from the colors(because I know you love pink), the words, and the memories
+        they all remind me of <strong>you</strong>.
+      </p>
+
+      <p>
+        You’ve been my reason to smile even on the hardest days.  
+        You’ve been my peace when everything feels chaotic, and my warmth when the world feels cold.  
+        I’ll never stop being grateful that our paths crossed.
+      </p>
+
+      <div class="heart-divider">💗 💗 💗</div>
+
+      <p>
+        So, before you explore everything here, take a deep breath and smile.  
+        Because every word and every picture in this whole thing is <strong>all for you</strong>,  
+        to remind you that you are <strong>loved, cherished, and deeply appreciated</strong>. 
+      </p>
+
+      <p style="text-align:center; margin-top:40px;">
+        <a href="memories.html" class="start-btn">Start Our Journey 💫</a>
+      </p>
+    </section>
+
+    <footer>
+      <p>Made with Love by your one and only baby</p>
+    </footer>
+  </div>
+
+  <audio autoplay loop>
+    <source src="music/if.mp3" type="audio/mp3">
+  </audio>
+</body>
+</html>

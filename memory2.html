@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First Photobooth Together</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Only memory-specific styles */
+    .memory-content {
+      max-width: 800px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.85);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      animation: fadeIn 1s ease;
+    }
+
+    .memory-content img,
+    .memory-content video {
+      width: 100%;
+      border-radius: 15px;
+      margin: 15px 0;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 25px;
+      color: #fff;
+      background: #d6336c;
+      padding: 10px 20px;
+      border-radius: 20px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .back-link:hover {
+      background: #ff4d94;
+    }
+
+    .fade-heart {
+      text-align: center;
+      font-size: 2rem;
+      animation: heartbeat 1.5s infinite;
+      color: #ff4d94;
+      margin: 20px 0;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="memories.html">Memories</a>
+      <a href="letter.html">Letter</a>
+      <a href="mood.html">Special</a>
+    </nav>
+
+    <header>
+      <h1>First Photobooth Together</h1>
+      <p>That day I was trying to steal a kiss</p>
+    </header>
+
+    <div class="memory-content">
+      <h2>Our First Photobooth</h2>
+
+      <p>
+        I still remember this day so clearly, our first photobooth together.  
+        We couldn’t stop laughing because we didn’t know how to pose at first,  
+        but it ended up being one of my favorite memories.  
+        Every photo from that booth captured not just our smiles,  
+        how genuinely happy we were just being together.  
+        I wanted to kiss you on the cheek,  
+        but you wouldn’t let me and I’m still a little mad about it!
+      </p>
+
+      <img src="images/photobooth2.jpg" alt="Photobooth picture 2">
+
+      <video controls>
+        <source src="videos/photobooth.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+
+      <p class="fade-heart">💗 💗 💗</p>
+
+      <p>
+        Moments like these make me realize how lucky I am to have you.  
+        It’s the little things with you that turn ordinary days into unforgettable memories.
+      </p>
+
+      <a href="memories.html" class="back-link">← Back to Memories</a>
+    </div>
+
+    <footer>
+      <p>Made with Love by your one and only baby</p>
+    </footer>
+  </div>
+</body>
+</html>

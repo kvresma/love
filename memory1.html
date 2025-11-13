@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our First Kiss</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+    /* Only memory-specific styles */
+    .memory-content {
+      max-width: 800px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.85);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      animation: fadeIn 1s ease;
+    }
+
+    .memory-content img,
+    .memory-content video {
+      width: 100%;
+      border-radius: 15px;
+      margin: 15px 0;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 25px;
+      color: #fff;
+      background: #d6336c;
+      padding: 10px 20px;
+      border-radius: 20px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .back-link:hover {
+      background: #ff4d94;
+    }
+
+    .fade-heart {
+      text-align: center;
+      font-size: 2rem;
+      animation: heartbeat 1.5s infinite;
+      color: #ff4d94;
+      margin: 20px 0;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="memories.html">Memories</a>
+        <a href="letter.html">Letter</a>
+        <a href="mood.html">Special</a>
+    </nav>
+
+    <header>
+        <h1>Our First Kiss</h1>
+        <p>Trying on clothes… plotting a kiss</p>
+    </header>
+
+    <div class="memory-content">
+        <h2>That Day Inside The Fitting Room</h2>
+        <p>
+            I still remember that day so clearly, we pretended we were just trying on clothes, but really, we had a secret plan.
+            Inside that tiny fitting room, the soft light and the quiet space made it feel like it was just the two of us.
+            We leaned closer, hearts racing, ready for our little secret… our first kiss. And then it happened, just as we kissed,
+            the sound of our lips gave us away! I think we both froze for a moment, realizing someone might have heard us outside.
+            You got shy, I got shy, and suddenly leaving the fitting room felt a little awkward, but honestly, it made the memory even more unforgettable.
+            It was silly, a little embarrassing, and absolutely ours.
+        </p>
+        <img src="images/fittingroom1.jpg" alt="Inside the fitting room">
+        <img src="images/fittingroom2.jpg" alt="Laughing together">
+        <p class="fade-heart">💗 💗 💗</p>
+        <p>
+            And then... it happened. Our <strong>first kiss</strong>. Simple, soft, but it made time stop like the world disappeared and it was just us.
+            I didn’t realize how something so small could feel so magical.
+        </p>
+        <p>
+            That moment will forever be one of my favorites not because of where it happened, but because it was <strong>you</strong> I shared it with.
+        </p>
+        <a href="memories.html" class="back-link">← Back to Memories</a>
+    </div>
+
+    <footer>
+        <p>Made with Love by your one and only baby</p>
+    </footer>
+</body>
+</html>

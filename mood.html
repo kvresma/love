@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Special Comfort </title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .mood-buttons {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 15px;
+      margin: 30px auto;
+      width: 90%;
+      max-width: 900px;
+    }
+
+    .mood-buttons button {
+      padding: 15px 20px;
+      border: 2px solid #d6336c;
+      border-radius: 12px;
+      background: #fff;
+      color: #d6336c;
+      font-size: 1rem;
+      cursor: pointer;
+      font-weight: bold;
+      transition: transform 0.2s, background 0.3s, color 0.3s;
+      text-align: center;
+    }
+
+    .mood-buttons button:hover {
+      transform: scale(1.05);
+      background: #d6336c;
+      color: #fff;
+    }
+
+    #moodMessage {
+      margin-top: 40px;
+      font-size: 1.2rem;
+      text-align: center;
+      max-width: 700px;
+      line-height: 1.5;
+      background: rgba(255, 255, 255, 0.85);
+      padding: 25px;
+      border-radius: 20px;
+      border: 1px solid #d6336c;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      min-height: 120px;
+      margin-bottom: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="memories.html">Memories</a>
+    <a href="letter.html">Letter</a>
+    <a href="mood.html">Special</a>
+  </nav>
+
+  <header>
+    <h1>Hi My Love</h1>
+    <p>Use this whenever you need, especially when I’m not around</p>
+  </header>
+
+  <section>
+    <div class="mood-buttons">
+      <button onclick="showMood('sad')">Click if you feel sad</button>
+      <button onclick="showMood('lonely')">Click if you feel lonely</button>
+      <button onclick="showMood('tired')">Click if you feel tired</button>
+      <button onclick="showMood('angry')">Click if you feel angry</button>
+      <button onclick="showMood('stressed')">Click if you feel stressed</button>
+      <button onclick="showMood('confused')">Click if you feel confused</button>
+      <button onclick="showMood('overwhelmed')">Click if you feel overwhelmed</button>
+      <button onclick="showMood('disappointed')">Click if you feel disappointed</button>
+      <button onclick="showMood('anxious')">Click if you feel anxious</button>
+      <button onclick="showMood('hurt')">Click if you feel hurt</button>
+      <button onclick="showMood('rejected')">Click if you feel rejected</button>
+      <button onclick="showMood('guilty')">Click if you feel guilty</button>
+      <button onclick="showMood('frustrated')">Click if you feel frustrated</button>
+      <button onclick="showMood('overthinking')">Click if you are overthinking</button>
+      <button onclick="showMood('helpless')">Click if you feel helpless</button>
+      <button onclick="showMood('anxious2')">Click if you feel nervous</button>
+      <button onclick="showMood('insecure')">Click if you feel insecure</button>
+      <button onclick="showMood('hopeless')">Click if you feel hopeless</button>
+      <button onclick="showMood('sad2')">Click if you feel low</button>
+      <button onclick="showMood('upset')">Click if you feel upset</button>
+      <button onclick="showMood('worried')">Click if you feel worried</button>
+      <button onclick="showMood('unmotivated')">Click if you feel unmotivated</button>
+      <button onclick="showMood('regret')">Click if you feel regret</button>
+      <button onclick="showMood('overloaded')">Click if you feel overloaded</button>
+      <button onclick="showMood('resentful')">Click if you feel resentful</button>
+    </div>
+
+    <div id="moodMessage"></div>
+  </section>
+
+  <footer>
+    <p>Made with Love by your one and only baby</p>
+  </footer>
+
+  <script>
+    function showMood(mood) {
+      let message = '';
+
+      switch(mood) {
+        case 'sad':
+        case 'sad2':
+          message = "I know you feel down right now, but remember this feeling will pass. Take a deep breath and know you are loved and valued.";
+          break;
+        case 'lonely':
+          message = "Whenever you feel alone, remember I’m thinking of you and holding you close in my heart.";
+          break;
+        case 'tired':
+          message = "It’s okay to rest. Give yourself a break and recharge. You are doing your best, and that’s enough.";
+          break;
+        case 'angry':
+          message = "Take a moment to breathe and release the anger. I believe in you and I’m here to support you my love.";
+          break;
+        case 'stressed':
+          message = "Life feels heavy sometimes, but step by step, you will get through it. You are stronger than you think baby.";
+          break;
+        case 'confused':
+          message = "It’s normal to feel uncertain. Trust yourself and take one small step forward.";
+          break;
+        case 'overwhelmed':
+        case 'overloaded':
+          message = "When everything piles up, pause. Breathe. You don’t have to handle it all at once.";
+          break;
+        case 'disappointed':
+          message = "Things didn’t go as you hoped, but don't worry baby brighter moments are coming. Keep your heart open.";
+          break;
+        case 'anxious':
+        case 'anxious2':
+          message = "Take a deep breath. You are safe and capable. I believe in you completely.";
+          break;
+        case 'hurt':
+          message = "It’s okay to feel hurt. Let yourself feel it, and remember I am here for you always.";
+          break;
+        case 'rejected':
+          message = "Being rejected doesn’t define you. You are loved and precious, just as you are.";
+          break;
+        case 'guilty':
+          message = "Everyone makes mistakes. Be gentle with yourself. You are learning and growing.";
+          break;
+        case 'frustrated':
+          message = "Take a pause. Breathe. Things will get easier, and you are doing your best.";
+          break;
+        case 'overthinking':
+          message = "Breathe, baby. One step at a time — you’ve got this, and I believe in you.";
+          break;
+        case 'helpless':
+          message = "It’s okay to feel stuck or overwhelmed. Remember, you’ve faced tough times before, and you can get through this too. I’m with you.";
+          break;
+        case 'insecure':
+          message = "baby, never doubt yourself. You are incredibly strong, smart, and yes, absolutely gorgeous. I believe in you and I’ll always be here for you.";
+          break;
+        case 'hopeless':
+          message = "Even in the darkest moments, hope can return. I believe in you and your heart.";
+          break;
+        case 'upset':
+          message = "It’s okay to feel upset. Let it out, then remember you are loved and cherished.";
+          break;
+        case 'worried':
+          message = "My love, breathe for me. Whatever is troubling you now will pass.";
+          break;
+        case 'unmotivated':
+          message = "It’s okay to rest before trying again. Even small steps count, and I know you can do it.";
+          break;
+        case 'regret':
+          message = "Don’t dwell on the past. You are growing and learning every day. Forgive yourself.";
+          break;
+        case 'resentful':
+          message = "Let go of the bitterness, even a little. Your heart deserves peace and love.";
+          break;
+        default:
+          message = "Whenever you feel down, remember you are deeply loved and appreciated. I’m always here for you.";
+      }
+
+      document.getElementById('moodMessage').innerText = message;
+    }
+  </script>
+
+</body>
+</html>
